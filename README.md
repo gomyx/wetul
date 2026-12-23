@@ -1,8 +1,8 @@
 # wetul
 
-Small TypeScript command for bool fix across YAML documents, written so the output can be committed and diffed.
+The wetul CLI is a TS validator that repairs YML truthy-value pitfalls and keeps its reports stable for version control.
 
-wetul - bool fix for YAML documents, in TypeScript
+wetul: a YML truthy-value repair utility (TS)
 
 
 ## Documentation
